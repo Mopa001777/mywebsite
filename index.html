@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hassnae – 20 Years of Light</title>
+    <style>
+        body {
+            background: linear-gradient(to right, #fbc2eb, #a6c1ee);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            padding: 20px;
+            margin: 0;
+            color: #333;
+        }
+        .content {
+            max-width: 800px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+        img {
+            max-width: 100%;
+            border-radius: 20px;
+        }
+        h2 {
+            color: #b14fcf;
+        }
+        .poem, .bio, .letter {
+            margin-top: 30px;
+        }
+    
+        .hover-box {
+            position: relative;
+            overflow: hidden;
+            border-radius: 12px;
+        }
+        .hover-box img {
+            width: 100%;
+            display: block;
+        }
+        .hover-box span {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: rgba(0, 0, 0, 0.6);
+            color: white;
+            padding: 10px;
+            text-align: center;
+            opacity: 0;
+            transition: opacity 0.3s;
+        }
+        .hover-box:hover span {
+            opacity: 1;
+        }
+
+</style>
+</head>
+<body>
+    <div class="content">
+        <img src="assets/hassnae_art_clean.png" alt="Welcome Image" style="margin-bottom: 30px;">
+<div class="poem">
+            <h2>A Poem for Hassnae</h2>
+            <p>
+                In your smile lives a natural light,<br>
+                Brightening days, making hearts ignite.<br>
+                Your presence soft, like petals in spring,<br>
+                A melody only angels sing.<br><br>
+
+                With twenty years of beauty and grace,<br>
+                You walk with calm, a radiant pace.<br>
+                The world is lucky to know your name,<br>
+                A gentle star in life's vast game.
+            </p>
+        </div>
+        <div class="bio">
+            <h2>Who is Hassnae?</h2>
+            <p>
+                A heart so warm, a soul so bright,<br>
+                Always spreading joy and light.<br>
+                With every laugh and every cheer,<br>
+                You make the world feel near and dear.
+            </p>
+        </div>
+        <div class="letter">
+            <h2>A Letter to the Future</h2>
+            <p>
+                Never forget how far you’ve come,<br>
+                And how many lives you’ve brightened along the way.<br>
+                And may Allah grant you a long life full of joy & success.
+            </p>
+        </div>
+    </div>
+
+<hr>
+<div class="section">
+    <h2>🖼️ Gallery of Memories</h2>
+    <div class="gallery">
+        <div class="hover-box"><span>تحت شجرة وردية</span></div>
+        <div class="hover-box"><img src="assets/memory2.jpg" alt="Memory 2"><span>تطير وسط السماء</span></div>
+        <div class="hover-box"><img src="assets/memory3.jpg" alt="Memory 3"><span>في عالم من النجوم</span></div>
+        <div class="hover-box"><img src="assets/memory4.jpg" alt="Memory 4"><span>في مدينة من الحلوى</span></div>
+        <div class="hover-box"><img src="assets/memory5.jpg" alt="Memory 5"><span>بين الأرانب الوردية</span></div>
+        <div class="hover-box"><img src="assets/memory6.jpg" alt="Memory 6"><span>نظرة حالمة وسط الألوان</span></div>
+    </div>
+</div>
+
+<div class="section">
+    <h2>🦸‍♀️ أنتِ البطلة!</h2>
+    <p>في صباحٍ مشمس، استيقظتِ حسناء لتجد رسالة سحرية على نافذتها:</p>
+    <blockquote>"أيتها البطلة، لديك مهمة اليوم: إسعاد قلبٍ صغيرٍ يحتاج إلى ضوءك."</blockquote>
+    <p>تخرج حسناء من بيتها وتلتقي ثلاث طرق:</p>
+    <ul>
+        <li><b>الغابة الوردية</b> - حيث الطيور تتكلم.</li>
+        <li><b>مدينة البالونات</b> - كل فكرة سعيدة تصبح بالونة.</li>
+        <li><b>جزيرة الكتب</b> - الكتب تطير وتهمس بالحكايات.</li>
+    </ul>
+    <p>إلى أين تذهبين؟</p>
+    <p><i>هذه قصتك، يا حسناء. وكل اختيار تصنعينه، يصنع عالماً جميلاً حولك 🌟</i></p>
+</div>
+
+<a href="index.html" class="button">العودة إلى الصفحة الرئيسية</a>
+
+
+<div class="interactive-story" style="margin-top: 40px;">
+    <h2 style="color: #b14fcf;">اختاري طريقك يا حسناء 🌟</h2>
+    <p>في يومٍ مشمس، استيقظت حسناء لتجد رسالة سحرية بجانب سريرها تخبرها أنها أمام ثلاثة أبواب:</p>
+    <ul>
+        <li><button onclick="showStory('memory')">باب الذكريات ✨</button></li>
+        <li><button onclick="showStory('adventure')">باب المغامرات 🗺️</button></li>
+        <li><button onclick="showStory('dream')">باب الأحلام 🌙</button></li>
+    </ul>
+    <div id="storyResult" style="margin-top: 20px; font-weight: bold;"></div>
+</div>
+
+<script>
+function showStory(choice) {
+    let result = "";
+    if (choice === 'memory') {
+        result = "تفتح حسناء الباب لتجد ألبوم صور مليء بالحب، تبتسم وتتذكر كم هي محبوبة.";
+    } else if (choice === 'adventure') {
+        result = "تدخل حسناء عالمًا سحريًا وتطير على ظهر طائر أرجواني، تعود وقد امتلأت روحها بالحماس.";
+    } else if (choice === 'dream') {
+        result = "تغفو لحظة خلف الباب، وتحلم بلقاء مع نجوم تتراقص لأجلها. تستيقظ وقلبها مليء بالسلام.";
+    }
+    document.getElementById('storyResult').innerText = result + " 💖";
+}
+</script>
+
+</body>
+</html>
